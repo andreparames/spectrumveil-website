@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SpectrumVeil — Digital Design Studio</title>
+<meta name="description" content="SpectrumVeil is a digital design studio crafting clarity from complexity through precision digital experiences. Based in Almada, Portugal.">
+<meta name="keywords" content="digital design, UX, UI, design studio, Portugal, spectrumveil, DogsAfield">
+<meta name="author" content="SpectrumVeil">
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="SpectrumVeil — Digital Design Studio">
+<meta property="og:description" content="Crafting clarity from complexity through precision digital experiences.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spectrumveil.io">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SpectrumVeil — Digital Design Studio">
+<meta name="twitter:description" content="Crafting clarity from complexity through precision digital experiences.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SpectrumVeil",
+  "description": "Crafting clarity from complexity through precision digital experiences.",
+  "url": "https://spectrumveil.io",
+  "email": "spectrumveil@andreparames.com",
+  "location": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Almada",
+      "addressCountry": "PT"
+    }
+  }
+}
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #000;
+    color: #fff;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    overflow-x: hidden;
+  }
+
+  .gradient-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #6c63ff, #00d4ff, transparent);
+    z-index: 10;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+  }
+
+  .badge {
+    display: inline-block;
+    border: 1px solid rgba(108, 99, 255, 0.3);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.25rem;
+    border-radius: 999px;
+    margin-bottom: 3rem;
+  }
+
+  h1 {
+    font-size: clamp(3rem, 12vw, 8rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  h1 .accent {
+    background: linear-gradient(135deg, #6c63ff 0%, #00d4ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .tagline {
+    font-size: clamp(1rem, 2.5vw, 1.35rem);
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    max-width: 600px;
+  }
+
+  .divider {
+    width: 3rem;
+    height: 1px;
+    background: linear-gradient(90deg, #6c63ff, #00d4ff);
+    margin: 2rem 0;
+  }
+
+  .coming-soon {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+  }
+
+  .soon-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #6c63ff;
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.3); }
+  }
+
+  .soon-label {
+    color: rgba(255, 255, 255, 0.25);
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .soon-name {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+  }
+
+  .soon-status {
+    color: rgba(108, 99, 255, 0.6);
+    font-weight: 500;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+  }
+
+  footer {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem 3rem;
+    padding: 2.5rem 0 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  footer a {
+    color: rgba(255, 255, 255, 0.35);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  footer a:hover {
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  footer svg {
+    width: 14px;
+    height: 14px;
+    opacity: 0.5;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 1.5rem; }
+    footer { gap: 1rem 1.5rem; }
+    .coming-soon { gap: 0.5rem; flex-wrap: wrap; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+  <div class="gradient-bar"></div>
+
+  <main>
+    <h1>Spectrum<span class="accent">Veil</span></h1>
+
+    <p class="tagline">We illuminate the invisible — crafting clarity from complexity through precision digital experiences.</p>
+
+    <div class="divider"></div>
+
+    <div class="coming-soon">
+      <span class="soon-dot"></span>
+      <span class="soon-label">Mobile App</span>
+      <span class="soon-name">DogsAfield</span>
+      <span class="soon-status">Coming 2026</span>
+    </div>
+  </main>
+
+  <footer>
+    <a href="mailto:spectrumveil@andreparames.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="M22 4L12 13L2 4"/>
+      </svg>
+      spectrumveil@andreparames.com
+    </a>
+    <a href="https://maps.google.com/?q=Almada+Portugal" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      Almada, Portugal
+    </a>
+  </footer>
+</body>
+</html>
